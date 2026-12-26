@@ -298,34 +298,20 @@ $$('.svc').forEach(b=>b.onclick=()=>{
 });
 
 /* ---------- project form ---------- */
+/* FORM KEY: paste the access key from web3forms.com between the quotes. It is public by design, not a password.
+   With a key, the form emails Tarun by itself. While it is empty, the visitor's own email app opens instead. */
+const FORM_KEY='5ec13689-daec-410a-94d6-7c3b0183555e';
 const MAIL='tarunsharma97662@gmail.com',ask=$('#ask'),form=$('#askf'),done=$('#askd'),send=$('#asks');
 const rules={
   'q-name':v=>v.trim()?'':'Please enter your name.',
   'q-email':v=>!v.trim()?'Please enter your email so I can reply.':/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim())?'':'This email looks incomplete. Example: you@company.com',
   'q-phone':v=>!v.trim()||v.replace(/\D/g,'').length>=7&&/^[+\d\s().-]+$/.test(v.trim())?'':'Please enter the full number with its country code.',
   'q-msg':v=>v.trim().length>=20?'':'Please add a little more detail, at least 20 characters.'};
-/* ----- thank-you email sent to the visitor: edit the words here ----- */
-const thanks=(name,services,timeline)=>`Hi ${name},
-
-Thank you for telling me about your project. Your message has reached me, and I will read it and reply to this email address.
-
-What you asked for: ${services}${timeline?'\nWhen you need it: '+timeline:''}
-
-To help us start faster, you can keep these ready:
-1. A small sample of your data, with private details removed
-2. The report you use today, if you have one
-3. The main questions the new report should answer
-
-If anything is urgent, call me on +91 72909 16610.
-
-Regards,
-Tarun Sharma
-Data Analyst: Power BI, SQL, Excel
-linkedin.com/in/tarun-sharma-564562239`;
 const test=id=>{const e=$('#'+id),m=rules[id](e.value);$('#'+id+'-e').textContent=m;e.setAttribute('aria-invalid',!!m);return!m};
 Object.keys(rules).forEach(id=>{const e=$('#'+id);e.onblur=()=>{if(e.value)test(id)};e.oninput=()=>{if(e.getAttribute('aria-invalid')==='true')test(id)}});
 function openAsk(){
   $$('#ask [name=service]').forEach(c=>{const b=$(`.svc[data-svc="${c.value}"]`);if(b)c.checked=b.getAttribute('aria-pressed')==='true'});
+  if(!FORM_KEY){$('#askp').textContent='Your email app opens with the message ready. You just press send.';send.textContent='Open in my email app'}
   form.hidden=false;done.hidden=true;ask.showModal();$('#q-name').focus({preventScroll:true});
 }
 const closeAsk=()=>{ask.classList.add('bye');setTimeout(()=>{ask.classList.remove('bye');ask.close()},calm.matches?0:200)};
@@ -336,7 +322,7 @@ $('#askb').onclick=()=>{done.hidden=true;form.hidden=false;$('#q-msg').focus()};
 // keep the services in the popup and on the page the same
 $$('#ask [name=service]').forEach(c=>c.onchange=()=>{const b=$(`.svc[data-svc="${c.value}"]`);if(b&&(b.getAttribute('aria-pressed')==='true')!==c.checked)b.click()});
 function finish(title,text,edit){form.hidden=true;done.hidden=false;$('#askt').textContent=title;$('#askm').textContent=text;$('#askb').hidden=!edit;done.querySelector('svg').style.display=edit?'none':'';$('#askt').focus()}
-form.onsubmit=e=>{
+form.onsubmit=async e=>{
   e.preventDefault();const bad=Object.keys(rules).filter(id=>!test(id));if(bad.length){$('#'+bad[0]).focus();return}
   if(form._honey.value)return;
   const v=n=>form[n].value.trim(),services=$$('#ask [name=service]:checked').map(c=>c.value).join(', ')||'Not chosen';
@@ -344,27 +330,23 @@ form.onsubmit=e=>{
   const info={Name:v('name'),Email:v('email'),Company:v('company'),Phone:v('phone'),Services:services,Timeline:v('timeline'),Budget:v('budget'),Details:v('details')};
   Object.keys(info).forEach(k=>{if(!info[k])delete info[k]});
   const byApp=()=>{location.href='mailto:'+MAIL+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(Object.entries(info).map(([k,t])=>k==='Details'?'\nProject details:\n'+t:k+': '+t).join('\n'))};
-  // on this computer (not online yet) nothing is sent to the form service: the visitor's email app opens instead
-  const online=location.protocol==='https:';
-  if(!online){byApp();finish('One more step','Your email app should open with the message ready. Press send there. If nothing opened, write to '+MAIL+'.',true);return}
-  // A normal form post, because the service sends the thank-you email only this way (not for background requests).
-  // The visitor passes its robot check and comes back to this page with ?sent=1.
-  const{Email,...rest}=info,next=new URL(location.pathname+'?sent=1',location.origin).href;
-  const data={email:Email,...rest,_subject:subject,_template:'table',_next:next,_autoresponse:thanks(v('name'),services,v('timeline'))};
-  try{sessionStorage.setItem('sent',JSON.stringify({name:v('name'),email:Email}))}catch(err){}
-  const post=document.createElement('form');post.method='POST';post.action='https://formsubmit.co/'+MAIL;post.hidden=true;
-  for(const k in data){const x=document.createElement('textarea');x.name=k;x.value=data[k];post.append(x)}
-  document.body.append(post);send.disabled=true;send.textContent='Sending…';post.submit();
+  const useApp=()=>{byApp();finish('One more step','Your email app should open with the message ready. Press send there. If nothing opened, write to '+MAIL+'.',true)};
+  if(!FORM_KEY){useApp();return}
+  let recent=[];try{recent=JSON.parse(localStorage.getItem('asked')||'[]').filter(t=>Date.now()-t<36e5)}catch(err){}
+  if(recent.length>=4){finish('Please wait a little','You have sent several messages in the last hour. For anything urgent, write to '+MAIL+'.',true);return}
+  send.disabled=true;send.textContent='Sending…';
+  const{Name,Email,...rest}=info,stop=new AbortController(),timer=setTimeout(()=>stop.abort(),20000);let sent=false;
+  try{
+    const res=await fetch('https://api.web3forms.com/submit',{method:'POST',signal:stop.signal,headers:{'Content-Type':'application/json',Accept:'application/json'},
+      body:JSON.stringify({access_key:FORM_KEY,subject,from_name:Name+' (portfolio form)',name:Name,email:Email,replyto:Email,...rest})});
+    const out=await res.json();sent=res.ok&&out.success===true;if(!sent)console.warn('Web3Forms:',out.message);
+  }catch(err){}
+  clearTimeout(timer);send.disabled=false;send.textContent='Send message';
+  if(!sent){useApp();return}
+  try{localStorage.setItem('asked',JSON.stringify([...recent,Date.now()]))}catch(err){}
+  finish('Message sent','Thank you, '+Name+'. Your message is in Tarun’s inbox, and the reply will come to '+Email+'.',false);
+  form.reset();$$('.svc[aria-pressed=true]').forEach(b=>b.click());
 };
-
-// back from the form service: show the confirmation once
-const fresh=()=>{send.disabled=false;send.textContent='Send message'};
-addEventListener('pageshow',e=>{if(e.persisted)fresh()});
-if(new URLSearchParams(location.search).has('sent')){
-  let p=null;try{p=JSON.parse(sessionStorage.getItem('sent'));sessionStorage.removeItem('sent')}catch(err){}
-  history.replaceState(null,'',location.pathname);
-  if(p){ask.showModal();finish('Message sent','Thank you, '+p.name+'. A thank-you email with a copy of your message is on its way to '+p.email+'. If you can’t see it, check your spam folder.',false)}
-}
 
 /* ---------- fixed pieces ---------- */
 $('#tiles').innerHTML=[['powerbi','Power BI'],['dax','DAX'],['excel','Advanced Excel'],['query','Power Query'],['sql','SQL'],['macro','Excel macros'],['mysql','MySQL'],['server','SQL Server'],['python','Python']].map(t=>`<div class="tile"><svg class="ic" aria-hidden="true"><use href="#i-${t[0]}"/></svg><h3>${t[1]}</h3></div>`).join('');
