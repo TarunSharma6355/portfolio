@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tarun Sharma, data analyst</title>
+<meta name="description" content="Tarun Sharma is a data analyst working in Power BI, SQL and Excel, open to roles and freelance projects across India and worldwide. Try a working dashboard.">
+<meta property="og:title" content="Tarun Sharma, data analyst">
+<meta property="og:description" content="Power BI, SQL and Excel. Four problems solved, and a dashboard you can use.">
+<meta name="theme-color" content="#e7e0fb">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..110,400..800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#work">Skip to work</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="i-powerbi" viewBox="0 0 24 24" fill="#d99a00"><path d="M10 12a1 1 0 0 1 1 1v11H4a1 1 0 0 1-1-1V13a1 1 0 0 1 1-1h6Zm-2-.5V7a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v17h-4.5V13a1.5 1.5 0 0 0-1.5-1.5H8Zm5-6V1a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v22a1 1 0 0 1-1 1h-3.5V7A1.5 1.5 0 0 0 15 5.5h-2Z"/></symbol>
+<symbol id="i-excel" viewBox="0 0 24 24" fill="#2f9563"><path d="M23 1.5q.41 0 .7.3.3.29.3.7v19q0 .41-.3.7-.29.3-.7.3H7q-.41 0-.7-.3-.3-.29-.3-.7V18H1q-.41 0-.7-.3-.3-.29-.3-.7V7q0-.41.3-.7Q.58 6 1 6h5V2.5q0-.41.3-.7.29-.3.7-.3zM6 13.28l1.42 2.66h2.14l-2.38-3.87 2.34-3.8H7.46l-1.3 2.4-.05.08-.04.09-.64-1.28-.66-1.29H2.59l2.27 3.82-2.48 3.85h2.16zM14.25 21v-3H7.5v3zm0-4.5v-3.75H12v3.75zm0-5.25V7.5H12v3.75zm0-5.25V3H7.5v3zm8.25 15v-3h-6.75v3zm0-4.5v-3.75h-6.75v3.75zm0-5.25V7.5h-6.75v3.75zm0-5.25V3h-6.75v3Z"/></symbol>
+<symbol id="i-mysql" viewBox="0 0 24 24" fill="#3f7fa8"><path d="M16.405 5.501c-.115 0-.193.014-.274.033v.013h.014c.054.104.146.18.214.273.054.107.1.214.154.32l.014-.015c.094-.066.14-.172.14-.333-.04-.047-.046-.094-.08-.14-.04-.067-.126-.1-.18-.153zM5.77 18.695h-.927a50.854 50.854 0 00-.27-4.41h-.008l-1.41 4.41H2.45l-1.4-4.41h-.01a72.892 72.892 0 00-.195 4.41H0c.055-1.966.192-3.81.41-5.53h1.15l1.335 4.064h.008l1.347-4.064h1.095c.242 2.015.384 3.86.428 5.53zm4.017-4.08c-.378 2.045-.876 3.533-1.492 4.46-.482.716-1.01 1.073-1.583 1.073-.153 0-.34-.046-.566-.138v-.494c.11.017.24.026.386.026.268 0 .483-.075.647-.222.197-.18.295-.382.295-.605 0-.155-.077-.47-.23-.944L6.23 14.615h.91l.727 2.36c.164.536.233.91.205 1.123.4-1.064.678-2.227.835-3.483zm12.325 4.08h-2.63v-5.53h.885v4.85h1.745zm-3.32.135l-1.016-.5c.09-.076.177-.158.255-.25.433-.506.648-1.258.648-2.253 0-1.83-.718-2.746-2.155-2.746-.704 0-1.254.232-1.65.697-.43.508-.646 1.256-.646 2.245 0 .972.19 1.686.574 2.14.35.41.877.615 1.583.615.264 0 .506-.033.725-.098l1.325.772.36-.622zM15.5 17.588c-.225-.36-.337-.94-.337-1.736 0-1.393.424-2.09 1.27-2.09.443 0 .77.167.977.5.224.362.336.936.336 1.723 0 1.404-.424 2.108-1.27 2.108-.445 0-.77-.167-.978-.5zm-1.658-.425c0 .47-.172.856-.516 1.156-.344.3-.803.45-1.384.45-.543 0-1.064-.172-1.573-.515l.237-.476c.438.22.833.328 1.19.328.332 0 .593-.073.783-.22a.754.754 0 00.3-.615c0-.33-.23-.61-.648-.845-.388-.213-1.163-.657-1.163-.657-.422-.307-.632-.636-.632-1.177 0-.45.157-.81.47-1.085.315-.278.72-.415 1.22-.415.512 0 .98.136 1.4.41l-.213.476a2.726 2.726 0 00-1.064-.23c-.283 0-.502.068-.654.206a.685.685 0 00-.248.524c0 .328.234.61.666.85.393.215 1.187.67 1.187.67.433.305.648.63.648 1.168zm9.382-5.852c-.535-.014-.95.04-1.297.188-.1.04-.26.04-.274.167.055.053.063.14.11.214.08.134.218.313.346.407.14.11.28.216.427.31.26.16.555.255.81.416.145.094.293.213.44.313.073.05.12.14.214.172v-.02c-.046-.06-.06-.147-.105-.214-.067-.067-.134-.127-.2-.193a3.223 3.223 0 00-.695-.675c-.214-.146-.682-.35-.77-.595l-.013-.014c.146-.013.32-.066.46-.106.227-.06.435-.047.67-.106.106-.027.213-.06.32-.094v-.06c-.12-.12-.21-.283-.334-.395a8.867 8.867 0 00-1.104-.823c-.21-.134-.476-.22-.697-.334-.08-.04-.214-.06-.26-.127-.12-.146-.19-.34-.275-.514a17.69 17.69 0 01-.547-1.163c-.12-.262-.193-.523-.34-.763-.69-1.137-1.437-1.826-2.586-2.5-.247-.14-.543-.2-.856-.274-.167-.008-.334-.02-.5-.027-.11-.047-.216-.174-.31-.235-.38-.24-1.364-.76-1.644-.072-.18.434.267.862.422 1.082.115.153.26.328.34.5.047.116.06.235.107.356.106.294.207.622.347.897.073.14.153.287.247.413.054.073.146.107.167.227-.094.136-.1.334-.154.5-.24.757-.146 1.693.194 2.25.107.166.362.534.703.393.3-.12.234-.5.32-.835.02-.08.007-.133.048-.187v.015c.094.188.188.367.274.555.206.328.566.668.867.895.16.12.287.328.487.402v-.02h-.015c-.043-.058-.1-.086-.154-.133a3.445 3.445 0 01-.35-.4 8.76 8.76 0 01-.747-1.218c-.11-.21-.202-.436-.29-.643-.04-.08-.04-.2-.107-.24-.1.146-.247.273-.32.453-.127.288-.14.642-.188 1.01-.027.007-.014 0-.027.014-.214-.052-.287-.274-.367-.46-.2-.475-.233-1.238-.06-1.785.047-.14.247-.582.167-.716-.042-.127-.174-.2-.247-.303a2.478 2.478 0 01-.24-.427c-.16-.374-.24-.788-.414-1.162-.08-.173-.22-.354-.334-.513-.127-.18-.267-.307-.368-.52-.033-.073-.08-.194-.027-.274.014-.054.042-.075.094-.09.088-.072.335.022.422.062.247.1.455.194.662.334.094.066.195.193.315.226h.14c.214.047.455.014.655.073.355.114.675.28.962.46a5.953 5.953 0 012.085 2.286c.08.154.115.295.188.455.14.33.313.663.455.982.14.315.275.636.476.897.1.14.502.213.682.286.133.06.34.115.46.188.23.14.454.3.67.454.11.076.443.243.463.378z"/></symbol>
+<symbol id="i-python" viewBox="0 0 24 24" fill="#4b83bd"><path d="M14.25.18l.9.2.73.26.59.3.45.32.34.34.25.34.16.33.1.3.04.26.02.2-.01.13V8.5l-.05.63-.13.55-.21.46-.26.38-.3.31-.33.25-.35.19-.35.14-.33.1-.3.07-.26.04-.21.02H8.77l-.69.05-.59.14-.5.22-.41.27-.33.32-.27.35-.2.36-.15.37-.1.35-.07.32-.04.27-.02.21v3.06H3.17l-.21-.03-.28-.07-.32-.12-.35-.18-.36-.26-.36-.36-.35-.46-.32-.59-.28-.73-.21-.88-.14-1.05-.05-1.23.06-1.22.16-1.04.24-.87.32-.71.36-.57.4-.44.42-.33.42-.24.4-.16.36-.1.32-.05.24-.01h.16l.06.01h8.16v-.83H6.18l-.01-2.75-.02-.37.05-.34.11-.31.17-.28.25-.26.31-.23.38-.2.44-.18.51-.15.58-.12.64-.1.71-.06.77-.04.84-.02 1.27.05zm-6.3 1.98l-.23.33-.08.41.08.41.23.34.33.22.41.09.41-.09.33-.22.23-.34.08-.41-.08-.41-.23-.33-.33-.22-.41-.09-.41.09zm13.09 3.95l.28.06.32.12.35.18.36.27.36.35.35.47.32.59.28.73.21.88.14 1.04.05 1.23-.06 1.23-.16 1.04-.24.86-.32.71-.36.57-.4.45-.42.33-.42.24-.4.16-.36.09-.32.05-.24.02-.16-.01h-8.22v.82h5.84l.01 2.76.02.36-.05.34-.11.31-.17.29-.25.25-.31.24-.38.2-.44.17-.51.15-.58.13-.64.09-.71.07-.77.04-.84.01-1.27-.04-1.07-.14-.9-.2-.73-.25-.59-.3-.45-.33-.34-.34-.25-.34-.16-.33-.1-.3-.04-.25-.02-.2.01-.13v-5.34l.05-.64.13-.54.21-.46.26-.38.3-.32.33-.24.35-.2.35-.14.33-.1.3-.06.26-.04.21-.02.13-.01h5.84l.69-.05.59-.14.5-.21.41-.28.33-.32.27-.35.2-.36.15-.36.1-.35.07-.32.04-.28.02-.21V6.07h2.09l.14.01zm-6.47 14.25l-.23.33-.08.41.08.41.23.33.33.23.41.08.41-.08.33-.23.23-.33.08-.41-.08-.41-.23-.33-.33-.23-.41-.08-.41.08z"/></symbol>
+<symbol id="i-dax" viewBox="0 0 24 24" fill="#7a63d6"><rect x="1" y="3" width="22" height="18" rx="4"/><path d="M11.500 6.800c-2.600-.8-3.400.8-3.700 2.600L6.700 16c-.2 1.200-.8 1.800-1.900 1.500M5.600 10.600h4.600M12.500 10.500l5.200 6.200M17.900 10.500l-5.600 6.200" fill="none" stroke="#fff" stroke-width="1.700" stroke-linecap="round"/></symbol>
+<symbol id="i-query" viewBox="0 0 24 24" fill="#3e9c8a"><path d="M2 3h20l-7.500 8.500V18l-5 3.200v-9.700z"/><path d="M6.500 6h11" stroke="#fff" stroke-width="1.600" stroke-linecap="round"/></symbol>
+<symbol id="i-sql" viewBox="0 0 24 24" fill="#5f7fe0"><path d="M12 1c5 0 9 1.500 9 3.500v15c0 2-4 3.500-9 3.500s-9-1.500-9-3.500v-15C3 2.500 7 1 12 1z"/><path d="M3 4.700C3 6.700 7 8 12 8s9-1.300 9-3.300M3 9.900c0 2 4 3.300 9 3.300s9-1.300 9-3.300M3 15.100c0 2 4 3.300 9 3.300s9-1.300 9-3.300" fill="none" stroke="#fff" stroke-width="1.500"/></symbol>
+<symbol id="i-macro" viewBox="0 0 24 24" fill="#dd7d5b"><rect x="1" y="2" width="22" height="20" rx="4"/><path d="M1 7.500h22" stroke="#fff" stroke-width="1.500"/><path d="M9.500 10.500v8l7-4z" fill="#fff"/></symbol>
+<symbol id="i-server" viewBox="0 0 24 24" fill="#cf5f7e"><rect x="2" y="1.500" width="20" height="6" rx="1.800"/><rect x="2" y="9" width="20" height="6" rx="1.800"/><rect x="2" y="16.500" width="20" height="6" rx="1.800"/><path d="M5.500 4.500h.1M5.500 12h.1M5.500 19.500h.1" stroke="#fff" stroke-width="2.200" stroke-linecap="round"/><path d="M12 4.500h6.500M12 12h6.500M12 19.500h6.500" stroke="#fff" stroke-width="1.300" stroke-linecap="round"/></symbol>
+<symbol id="i-web" viewBox="0 0 24 24" fill="#5f7fe0"><g color="#5f7fe0"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M2 12h20M12 2c6 6 6 14 0 20M12 2c-6 6-6 14 0 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g></symbol>
+<symbol id="i-feed" viewBox="0 0 24 24" fill="#dd7d5b"><g color="#dd7d5b"><path d="M4 20h.1M4 12a8 8 0 0 1 8 8M4 4a16 16 0 0 1 16 16" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g></symbol>
+<symbol id="i-trend" viewBox="0 0 24 24" fill="#2f9563"><g color="#2f9563"><path d="M2 21h20M3 16l6-6 4 4 8-9M15 5h6v6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g></symbol>
+<symbol id="i-check" viewBox="0 0 24 24" fill="#7a63d6"><circle cx="12" cy="12" r="11"/><path d="M6.500 12.500l3.700 3.700 7.300-8" fill="none" stroke="#fff" stroke-width="2.300" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+<nav aria-label="Main">
+  <a class="brand" href="#top" aria-label="Tarun Sharma, back to top"><svg id="mark" viewBox="0 0 50 50" aria-hidden="true"></svg><b>Tarun Sharma</b></a>
+  <a class="opt" href="#work">Work</a><a href="#dashboard">Dashboard</a><a class="opt" href="#skills">Skills</a><a class="opt" href="#freelance">Freelance</a><a class="opt" href="#experience">Experience</a>
+  <a class="btn" href="#contact">Contact</a>
+</nav>
+<canvas id="mouse" aria-hidden="true"></canvas>
+<div id="cells" aria-hidden="true"></div>
+
+<main id="top">
+<header class="band hero">
+  <div class="copy">
+    <h1 aria-label="I turn messy data into decisions, dashboards, clear reports and answers"><span aria-hidden="true">I turn messy data into <span class="word" id="word"><span>decisions</span></span></span></h1>
+    <p class="lead">I’m Tarun Sharma, a data analyst with close to three years in MIS reporting, SQL and Power BI, most of it in chemical market data. Senior management uses my dashboards every week.</p>
+    <p class="open"><i></i>Open to roles and freelance projects across India and worldwide</p>
+    <p class="row"><a class="btn" href="#dashboard">Try a dashboard</a><a class="btn line" href="Tarun-Sharma-Resume.pdf" download>Download resume</a></p>
+  </div>
+  <div class="sheetwrap">
+    <div class="cols" aria-hidden="true"><span>A</span><span>B</span><span>C</span><span>D</span><span>E</span></div>
+    <div class="rows" aria-hidden="true"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span></div>
+    <div class="sheet" data-stage="hero">
+      <p style="grid-area:3/1/4/3"><b>9+</b>reports automated</p>
+      <p style="grid-area:3/4/4/6"><b>35%</b>less query run time</p>
+      <p style="grid-area:5/1/6/3"><b>50+</b>chemicals tracked</p>
+      <p style="grid-area:5/4/6/6"><b>18</b>months reconciled</p>
+    </div>
+    <button class="link" data-mix>Shuffle the cells</button>
+  </div>
+</header>
+
+<section class="ex" id="ship" aria-labelledby="exh">
+  <div class="exstage">
+    <svg class="exframe" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfdafb"/><stop offset="1" stop-color="#ffe0df"/></linearGradient><linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b9daf4"/><stop offset="1" stop-color="#98c5eb"/></linearGradient></defs>
+      <g id="zoom"><rect x="-200" y="-200" width="2000" height="900" fill="url(#sky)"/>
+      <g data-d=".12"><circle cx="985" cy="520" r="150" fill="#ffd68a"/></g>
+      <g data-d=".25" fill="#ffffff"><path d="M1240 250h230a14 14 0 0 0 0-28h-50.6a26 26 0 0 0-69-14a20 20 0 0 0-46 14h-64.4a14 14 0 0 0 0 28z"/><path d="M520 390h110a14 14 0 0 0 0-28h-24.2a26 26 0 0 0-33-14a20 20 0 0 0-22 14h-30.800000000000004a14 14 0 0 0 0 28z"/></g>
+      <g data-d=".4" fill="#c6b8ee"><path d="M-150 600V545H60V470h26v75h54V420h22v125h60v-46h90v46h70V380h16v165h34V440h30v105h480v-40h70v40h60V400h24v145h40V450h30v95h90v-60h100v60h60V360h18v185h200v60z"/><path d="M1010 560v-78q45-24 90 0v78z"/><path d="M250 558v-68q50-24 100 0v68z"/></g>
+      <path d="M-200 556H1800V1100H-200z" fill="url(#sea)"/><path d="M850 572h270M880 590h210M915 608h140" stroke="#ffd68a" stroke-width="5" stroke-linecap="round" opacity=".75"/>
+      <g data-d=".65"><path d="M455 402h118v118H455z" fill="#fff"/><path d="M573 402v118h-30V402z" fill="#dfe6fb"/><path d="M440 390h148v14H440z" fill="#fff"/><path d="M468 418h64v14h-64zM468 446h64v10h-64zM468 470h64v10h-64z" fill="#8c7ae0"/><path d="M480 342h36v48h-36z" fill="#f59fb3"/><path d="M480 354h36v10h-36z" fill="#ffd68a"/><path d="M640 516V384M960 516V384" stroke="#8c7ae0" stroke-width="5"/>
+        <path d="M400 518H1090q60-4 110-34q-14 90-70 160H450q-44-50-50-126z" fill="#8c7ae0"/><path d="M400 518H1090q60-4 110-34l-5 24q-50 30-110 32H404z" fill="#ab9cf1"/><path d="M418 582H1158l-28 62H450z" fill="#f59fb3"/>
+        <g id="boxes"></g></g>
+      <g data-d=".85"><path d="M-150 618q33.92857142857143 -16 67.85714285714286 0t67.85714285714286 0q33.92857142857143 -16 67.85714285714286 0t67.85714285714286 0q33.92857142857143 -16 67.85714285714286 0t67.85714285714286 0q33.92857142857143 -16 67.85714285714286 0t67.85714285714286 0q33.92857142857143 -16 67.85714285714286 0t67.85714285714286 0q33.92857142857143 -16 67.85714285714286 0t67.85714285714286 0q33.92857142857143 -16 67.85714285714286 0t67.85714285714286 0q33.92857142857143 -16 67.85714285714286 0t67.85714285714286 0q33.92857142857143 -16 67.85714285714286 0t67.85714285714286 0q33.92857142857143 -16 67.85714285714286 0t67.85714285714286 0q33.92857142857143 -16 67.85714285714286 0t67.85714285714286 0q33.92857142857143 -16 67.85714285714286 0t67.85714285714286 0q33.92857142857143 -16 67.85714285714286 0t67.85714285714286 0q33.92857142857143 -16 67.85714285714286 0t67.85714285714286 0V1100H-150z" fill="#88b9e4"/></g>
+      <g data-d="1.15" fill="#9488c9"><path d="M-150 706q47.5 -20 95 0t95 0q47.5 -20 95 0t95 0q47.5 -20 95 0t95 0q47.5 -20 95 0t95 0q47.5 -20 95 0t95 0q47.5 -20 95 0t95 0q47.5 -20 95 0t95 0q47.5 -20 95 0t95 0q47.5 -20 95 0t95 0q47.5 -20 95 0t95 0V1100H-150z" fill="#76a9da"/><path d="M-60 850v-278q95-24 190 0v278z"/><path d="M150 860v-208q75-24 150 0v208z"/><path d="M1360 860V420h20v440zM1450 860V420h20v440zM1300 400h330v26H1300zM1372 400l44-90 44 90zM1318 426h6v120h-6zM1300 546h42v12h-42zM1366 560l98 100-10 10-98-100zM1366 660l98-100 10 10-98 100z"/><path d="M-200 800H1800V1100H-200z" fill="#fff6dc"/></g>
+      </g>
+    </svg>
+    <h2 id="exh">Behind every row is <span class="c2">a real shipment</span></h2>
+    <p class="exhint" aria-hidden="true">Keep scrolling</p>
+    <div class="excopy"><p>I track prices, imports and exports for 50+ global chemicals.</p><small>The nine containers are the nine cells from my logo.</small></div>
+  </div>
+</section>
+
+<section class="band flow" id="flow">
+  <h2>How raw data becomes <span class="c2">a working dashboard</span></h2>
+  <p class="lead">The sources I work with, what I do to them, and what people get at the end.</p>
+  <div class="map">
+    <svg id="wires" aria-hidden="true"></svg>
+    <div class="side in"><div class="node"><svg class="ic" aria-hidden="true"><use href="#i-server"/></svg><div><b>ERP data</b><small>System exports</small></div></div><div class="node"><svg class="ic" aria-hidden="true"><use href="#i-web"/></svg><div><b>Web data</b><small>Scraped prices</small></div></div><div class="node"><svg class="ic" aria-hidden="true"><use href="#i-feed"/></svg><div><b>Data feeds</b><small>Third-party sources</small></div></div></div>
+    <div class="hub"><div class="hubT" data-stage="flow"></div><b>TARUN</b><span id="hubstep">Collect</span></div>
+    <div class="side out"><div class="node"><svg class="ic" aria-hidden="true"><use href="#i-powerbi"/></svg><div><b>Dashboards</b><small>For weekly reviews</small></div><span class="mini mbars"><i></i><i></i><i></i><i></i></span></div><div class="node"><svg class="ic" aria-hidden="true"><use href="#i-excel"/></svg><div><b>MIS reports</b><small>9+ automated</small></div><span class="mini mrows"><i></i><i></i><i></i></span></div><div class="node"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><div><b>Trusted numbers</b><small>4 platforms matched</small></div><span class="mini mdots"><i></i><i></i><i></i><i></i></span></div></div>
+  </div>
+  <ol class="steps">
+    <li class="now"><svg viewBox="0 0 200 110" aria-hidden="true"><g class="drop"><rect x="20" y="14" width="160" height="16" rx="4"/><rect x="20" y="36" width="160" height="16" rx="4"/><rect x="20" y="58" width="160" height="16" rx="4"/><rect x="20" y="80" width="160" height="16" rx="4"/></g></svg><b>Collect</b><span>ERP exports, web data and feeds</span></li>
+    <li><svg viewBox="0 0 200 110" aria-hidden="true"><g class="grid"><rect x="20" y="14" width="37" height="24" rx="4"/><rect x="61" y="14" width="37" height="24" rx="4"/><rect x="102" y="14" width="37" height="24" rx="4" class="fix"/><rect x="143" y="14" width="37" height="24" rx="4"/><rect x="20" y="43" width="37" height="24" rx="4"/><rect x="61" y="43" width="37" height="24" rx="4" class="fix"/><rect x="102" y="43" width="37" height="24" rx="4"/><rect x="143" y="43" width="37" height="24" rx="4"/><rect x="20" y="72" width="37" height="24" rx="4"/><rect x="61" y="72" width="37" height="24" rx="4"/><rect x="102" y="72" width="37" height="24" rx="4"/><rect x="143" y="72" width="37" height="24" rx="4" class="fix"/></g></svg><b>Clean</b><span>Errors and duplicates fixed in Power Query and SQL</span></li>
+    <li><svg viewBox="0 0 200 110" aria-hidden="true"><path class="link2" pathLength="100" d="M62 28H100V55M138 28H100M62 84H100V55M138 84H100"/><g class="tabs"><rect x="16" y="12" width="46" height="32" rx="5"/><rect x="138" y="12" width="46" height="32" rx="5"/><rect x="16" y="68" width="46" height="32" rx="5"/><rect x="138" y="68" width="46" height="32" rx="5"/><rect class="core" x="74" y="36" width="52" height="38" rx="5"/></g></svg><b>Model</b><span>Tables joined and measures written in DAX</span></li>
+    <li><svg viewBox="0 0 200 110" aria-hidden="true"><g class="grow"><rect x="24" y="58" width="22" height="42" rx="4"/><rect x="56" y="42" width="22" height="58" rx="4"/><rect x="88" y="50" width="22" height="50" rx="4"/><rect x="120" y="28" width="22" height="72" rx="4"/><rect x="152" y="16" width="22" height="84" rx="4"/></g><path class="line2" pathLength="100" d="M35 46L67 30L99 38L131 16L163 6"/></svg><b>Publish</b><span>A Power BI view managers can read and use</span></li>
+  </ol>
+</section>
+
+<section class="band" id="work">
+  <div class="deep" aria-hidden="true"><i data-s=".10"></i><i data-s="-.16"></i><i data-s=".24"></i><i data-s="-.07"></i></div>
+  <h2>Four problems I was handed, <span class="c2">and what changed</span></h2>
+  <p class="lead">The nine cells in my logo do the explaining. Scroll, and watch them go from messy to sorted.</p>
+
+  <article class="case">
+    <figure><div class="stage y" data-stage="reports"></div><figcaption>Each cell is one recurring report.</figcaption></figure>
+    <div><h3>Recurring reports were typed by hand</h3>
+      <dl><dt>Problem</dt><dd>MIS reports depended on manual entry and copy-paste, and errors came with it.</dd>
+      <dt>What I did</dt><dd>Rebuilt them with Excel macros, Power Query and XLOOKUP so the same steps run the same way each time.</dd>
+      <dt>Result</dt><dd class="res"><b>9+ reports</b> automated, with most manual entry gone.</dd></dl></div>
+  </article>
+
+  <article class="case flip">
+    <figure><div class="stage b" data-stage="sql" id="sqlstage"></div><figcaption>Outline: run time before. Solid: after a 35% cut. Bar lengths are illustrative.</figcaption></figure>
+    <div><h3>Queries on 500K+ rows took too long</h3>
+      <dl><dt>Problem</dt><dd>Reports waited on slow MySQL queries over large datasets.</dd>
+      <dt>What I did</dt><dd>Read the execution plans, restructured the queries and added suitable indexes across 15+ of them.</dd>
+      <dt>Result</dt><dd class="res"><b>About 35%</b> less average run time.</dd></dl></div>
+  </article>
+
+  <article class="case">
+    <figure><div class="stage p" data-stage="merge"><span style="left:4%">ERP</span><span style="left:37%">Web-scraped</span><span style="left:70%">Third-party</span><i></i><em>One repository</em></div><figcaption>Three sources drop into one place.</figcaption></figure>
+    <div><h3>The data lived in three separate systems</h3>
+      <dl><dt>Problem</dt><dd>ERP data, web-scraped data and third-party feeds sat apart, with no central repository in the department.</dd>
+      <dt>What I did</dt><dd>Brought all three into one dashboard layer, then built Power BI dashboards on pricing, import/export and market KPIs.</dd>
+      <dt>Result</dt><dd class="res"><b>3 dashboards</b> that senior management uses in weekly strategy reviews.</dd></dl></div>
+  </article>
+
+  <article class="case flip">
+    <figure><div class="stage y" data-stage="recon"><u></u></div><figcaption>Each cell is two months of reconciliation reports.</figcaption></figure>
+    <div><h3>Four platforms had to agree on one number</h3>
+      <dl><dt>Problem</dt><dd>Figures were spread over 4 reporting platforms, and compliance and forecasting needed them to match.</dd>
+      <dt>What I did</dt><dd>Checked the platforms against each other and delivered a reconciliation report every month.</dd>
+      <dt>Result</dt><dd class="res"><b>18 months</b> in a row, consistent and audit-ready.</dd></dl></div>
+  </article>
+</section>
+
+<section class="band dark" id="dashboard">
+  <div class="deep" aria-hidden="true"><i data-s=".10"></i><i data-s="-.16"></i><i data-s=".24"></i><i data-s="-.07"></i></div>
+  <h2>Use the kind of <span class="c2">dashboard I build</span></h2>
+  <p class="lead">Change the region or period, pick a chemical, or switch to the data check and type a wrong number. All figures are sample data made for this page, not my employer’s.</p>
+  <div class="panel">
+    <div class="bar">
+      <div class="seg" role="group" aria-label="View"><button data-tab="market" aria-pressed="true">Market view</button><button data-tab="check" aria-pressed="false">Data check</button></div>
+      <div class="filters"><label for="region">Region</label><select id="region"><option>India</option><option>China</option><option>Europe</option><option>USA</option></select>
+      <div class="seg" role="group" aria-label="Period"><button data-n="3" aria-pressed="false">3 mo</button><button data-n="6" aria-pressed="true">6 mo</button><button data-n="12" aria-pressed="false">12 mo</button></div></div>
+    </div>
+    <div id="market">
+      <div class="kpis" id="kpis" aria-live="polite"></div>
+      <div class="charts">
+        <div><h3 id="bt"></h3><div id="bars" data-stage="bars"></div></div>
+        <div><h3 id="lt"></h3><div class="plot"><svg id="line" role="img"></svg><output class="tip" id="tip1" hidden></output></div>
+        <h3 id="vt"></h3><p class="legend"><span><i class="im"></i>Import</span><span><i class="xp"></i>Export</span></p><div class="plot"><svg id="vol" role="img"></svg><output class="tip" id="tip2" hidden></output></div></div>
+      </div>
+      <details open><summary>The SQL behind this view</summary><pre id="sql" tabindex="0"></pre></details>
+    </div>
+    <div id="check" hidden>
+      <div class="checkhead"><h3 id="cs" aria-live="polite"></h3><div class="row"><button class="btn" id="fix">Match all to ERP</button><button class="btn line" id="brk">Bring errors back</button></div></div>
+      <table><thead><tr><th>Import volume, kt</th><th>ERP</th><th>Web</th><th>Feed</th><th>Status</th></tr></thead><tbody id="rows" data-stage="rows"></tbody></table>
+    </div>
+  </div>
+</section>
+
+<section class="band blue" id="skills">
+  <div class="deep" aria-hidden="true"><i data-s=".10"></i><i data-s="-.16"></i><i data-s=".24"></i><i data-s="-.07"></i></div>
+  <h2>The tools <span class="c2">I work with</span></h2>
+  <div class="tiles" data-stage="tiles" id="tiles"></div>
+</section>
+
+<section class="band free" id="freelance">
+  <h2>Need a report or dashboard? <span class="c2">Hire me for a project</span></h2>
+  <p class="lead">I’m open to freelance work with clients in India and worldwide. Tap what you need, then tell me about your project.</p>
+  <div class="strip" data-stage="free"></div>
+  <div class="svcs" role="group" aria-label="What I can do"><button class="svc" aria-pressed="false" data-svc="Power BI dashboards"><svg class="ic" aria-hidden="true"><use href="#i-powerbi"/></svg><b>Power BI dashboards</b><span>KPI pages, a data model and DAX measures.</span><span class="proof">My experience: 3 dashboards used by senior management every week</span></button><button class="svc" aria-pressed="false" data-svc="Excel report automation"><svg class="ic" aria-hidden="true"><use href="#i-excel"/></svg><b>Excel report automation</b><span>Power Query, formulas and macros in place of copy-paste.</span><span class="proof">My experience: 9+ recurring reports automated</span></button><button class="svc" aria-pressed="false" data-svc="SQL queries and tuning"><svg class="ic" aria-hidden="true"><use href="#i-sql"/></svg><b>SQL queries and tuning</b><span>New queries, or slow ones made faster, in MySQL and SQL Server.</span><span class="proof">My experience: About 35% less average run time</span></button><button class="svc" aria-pressed="false" data-svc="Data cleaning and matching"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><b>Data cleaning and matching</b><span>Errors removed, and the rows where two systems disagree found.</span><span class="proof">My experience: 18 months of reconciliation reports in a row</span></button><button class="svc" aria-pressed="false" data-svc="Price and trade analysis"><svg class="ic" aria-hidden="true"><use href="#i-trend"/></svg><b>Price and trade analysis</b><span>Price, import and export trends explained clearly.</span><span class="proof">My experience: 50+ global chemicals tracked</span></button><button class="svc" aria-pressed="false" data-svc="One place for your data"><svg class="ic" aria-hidden="true"><use href="#i-server"/></svg><b>One place for your data</b><span>Files, feeds and exports brought into a single source.</span><span class="proof">My experience: Set up a department’s first central repository</span></button></div>
+  <div class="ask"><p id="picked" aria-live="polite">Nothing picked yet. You can also just write to me.</p><button class="btn" id="hire" type="button" aria-haspopup="dialog">Email me about a project</button></div>
+</section>
+
+<section class="band" id="experience">
+  <div class="deep" aria-hidden="true"><i data-s=".10"></i><i data-s="-.16"></i><i data-s=".24"></i><i data-s="-.07"></i></div>
+  <h2>My experience <span class="c2">and education</span></h2>
+  <div class="exp">
+    <div class="jobs"><div class="rail" data-stage="rail"></div><div>
+      <h3>Data Associate, Chem Analyst Private Limited</h3><p class="when">Noida. May 2024 to present</p>
+      <p>Pricing, supply-chain and trade analysis for 50+ global chemical commodities, supporting procurement decisions. The four problems above come from this job.</p>
+      <h3>SQL Trainee, Minerva Technology Solution Limited</h3><p class="when">Delhi. December 2023 to May 2024</p>
+      <ul><li>Wrote 50+ queries in Microsoft SQL Server on databases of 50K+ records.</li><li>Created stored procedures and query templates the team adopted as its standard.</li><li>Supported senior analysts on weekly performance reports, and cleaned and validated data before it reached BI reports.</li></ul></div></div>
+    <div class="edu"><h3>Master of Business Analytics</h3><p>Bharati Vidyapeeth University, Pune (distance learning). 2024 to 2026</p>
+      <h3>Data Analytics Certification</h3><p>Advanced Excel, Power BI and MySQL. Analytics Training Hub, Delhi. November 2023</p>
+      <h3>Bachelor of Computer Application</h3><p>Maharishi Dayanand University, Rohtak. July 2023</p></div>
+  </div>
+</section>
+
+<section class="band hero end" id="contact">
+  <div class="copy"><h2>Have a report that <span class="c2">eats someone’s week?</span></h2>
+    <p class="lead">I’m open to data analyst, MIS and business intelligence roles, and to freelance projects, across India and worldwide.</p>
+    <p><a class="mail" href="mailto:tarunsharma97662@gmail.com">tarunsharma97662@gmail.com</a></p>
+    <p class="row"><a class="btn" href="tel:+917290916610">Call +91 72909 16610</a><a class="btn line" href="https://www.linkedin.com/in/tarun-sharma-564562239/" target="_blank" rel="noopener">LinkedIn</a><a class="btn line" href="Tarun-Sharma-Resume.pdf" download>Resume</a></p>
+  </div>
+  <div class="sheetwrap"><div class="sheet plain" data-stage="end"></div><button class="link" data-mix>Shuffle the cells</button></div>
+</section>
+</main>
+<footer>Tarun Sharma. Based in India, open to work worldwide.</footer>
+<dialog id="ask" aria-labelledby="askh">
+  <form id="askf" novalidate>
+    <div class="askhead"><div><h2 id="askh">Tell me about <span class="c2">your project</span></h2><p>Your message goes straight to Tarun’s inbox.</p></div><button type="button" class="x" id="askx" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button></div>
+    <div class="askbody">
+      <div class="two">
+        <div class="fld"><label for="q-name">Your name</label><input id="q-name" name="name" autocomplete="name" maxlength="80" placeholder="e.g. Priya Mehta" required aria-describedby="q-name-e"><p class="err" id="q-name-e"></p></div>
+        <div class="fld"><label for="q-email">Email</label><input id="q-email" name="email" type="email" autocomplete="email" maxlength="120" placeholder="you@company.com" required aria-describedby="q-email-e"><p class="err" id="q-email-e"></p></div>
+        <div class="fld"><label for="q-company">Company <small>optional</small></label><input id="q-company" name="company" autocomplete="organization" maxlength="100" placeholder="Company or website"><p class="err" id="q-company-e"></p></div>
+        <div class="fld"><label for="q-phone">Phone or WhatsApp <small>optional</small></label><input id="q-phone" name="phone" type="tel" autocomplete="tel" maxlength="30" placeholder="With country code, e.g. +91" aria-describedby="q-phone-e"><p class="err" id="q-phone-e"></p></div>
+      </div>
+      <fieldset><legend>What do you need?</legend><div class="chips"><label><input type="checkbox" name="service" id="q-s0" value="Power BI dashboards"><span>Power BI dashboards</span></label><label><input type="checkbox" name="service" id="q-s1" value="Excel report automation"><span>Excel report automation</span></label><label><input type="checkbox" name="service" id="q-s2" value="SQL queries and tuning"><span>SQL queries and tuning</span></label><label><input type="checkbox" name="service" id="q-s3" value="Data cleaning and matching"><span>Data cleaning and matching</span></label><label><input type="checkbox" name="service" id="q-s4" value="Price and trade analysis"><span>Price and trade analysis</span></label><label><input type="checkbox" name="service" id="q-s5" value="One place for your data"><span>One place for your data</span></label><label><input type="checkbox" name="service" id="q-s6" value="Something else"><span>Something else</span></label></div></fieldset>
+      <div class="fld"><label for="q-msg">Project details</label><textarea id="q-msg" name="details" rows="5" maxlength="3000" placeholder="What do you do by hand today, where is the data (Excel, SQL, ERP), and what should the final report or dashboard show?" required aria-describedby="q-msg-e"></textarea><p class="err" id="q-msg-e"></p></div>
+      <div class="two">
+        <div class="fld"><label for="q-when">When do you need it? <small>optional</small></label><select id="q-when" name="timeline"><option value="">Choose a timeline</option><option>Within 1 week</option><option>Within 2 to 4 weeks</option><option>In 1 to 3 months</option><option>No fixed date</option></select><p class="err" id="q-when-e"></p></div>
+        <div class="fld"><label for="q-budget">Budget <small>optional</small></label><input id="q-budget" name="budget" maxlength="60" placeholder="Amount and currency, or “not sure”"><p class="err" id="q-budget-e"></p></div>
+      </div>
+      <input class="hp" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+    </div>
+    <div class="askfoot"><p id="askn">Please leave out passwords and private data. FormSubmit delivers your message, after a quick robot check, and emails you a copy.</p><button class="btn" id="asks" type="submit">Send message</button></div>
+  </form>
+  <div class="done" id="askd" hidden><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#bfe6d5"/><path pathLength="100" d="M19 33l9 9 18-20" fill="none" stroke="#2d2748" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg><h2 id="askt" tabindex="-1"></h2><p id="askm"></p><div class="row"><button class="btn" type="button" id="askc">Close</button><button class="btn line" type="button" id="askb">Edit message</button></div></div>
+</dialog>
+<script src="app.js"></script>
+</body></html>
