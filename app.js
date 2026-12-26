@@ -270,7 +270,7 @@ function nextWord(){
   const a=word.firstElementChild;a.innerHTML=letters(words[wi]);a.className='out';wi=(wi+1)%words.length;
   setTimeout(()=>{a.className='';a.innerHTML=letters(words[wi])},300);
 }
-word.onpointerenter=()=>hold=true;word.onpointerleave=()=>hold=false;
+word.onpointerenter=()=>{hold=true};word.onpointerleave=()=>{hold=false};
 setInterval(nextWord,2600);
 
 /* ---------- data-to-dashboard map ---------- */
@@ -308,7 +308,7 @@ const rules={
   'q-phone':v=>!v.trim()||v.replace(/\D/g,'').length>=7&&/^[+\d\s().-]+$/.test(v.trim())?'':'Please enter the full number with its country code.',
   'q-msg':v=>v.trim().length>=20?'':'Please add a little more detail, at least 20 characters.'};
 const test=id=>{const e=$('#'+id),m=rules[id](e.value);$('#'+id+'-e').textContent=m;e.setAttribute('aria-invalid',!!m);return!m};
-Object.keys(rules).forEach(id=>{const e=$('#'+id);e.onblur=()=>{if(e.value)test(id)};e.oninput=()=>{if(e.getAttribute('aria-invalid')==='true')test(id)}});
+Object.keys(rules).forEach(id=>{const e=$('#'+id);e.onblur=()=>{setTimeout(()=>{if(e.value&&document.activeElement!==e)test(id)},300)};e.oninput=()=>{if(e.getAttribute('aria-invalid')==='true')test(id)}});
 function openAsk(){
   $$('#ask [name=service]').forEach(c=>{const b=$(`.svc[data-svc="${c.value}"]`);if(b)c.checked=b.getAttribute('aria-pressed')==='true'});
   if(!FORM_KEY){$('#askp').textContent='Your email app opens with the message ready. You just press send.';send.textContent='Open in my email app'}
@@ -317,7 +317,8 @@ function openAsk(){
 const closeAsk=()=>{ask.classList.add('bye');setTimeout(()=>{ask.classList.remove('bye');ask.close()},calm.matches?0:200)};
 $('#hire').onclick=openAsk;$('#askx').onclick=$('#askc').onclick=closeAsk;
 ask.addEventListener('cancel',e=>{e.preventDefault();closeAsk()});
-let downOut=false;ask.onpointerdown=e=>downOut=e.target===ask;ask.onclick=e=>{if(e.target===ask&&downOut)closeAsk()};
+let downOut=false;ask.addEventListener('pointerdown',e=>{downOut=e.target===ask}); // braces matter: returning false here would block every click in the form
+ask.onclick=e=>{if(e.target===ask&&downOut)closeAsk()};
 $('#askb').onclick=()=>{done.hidden=true;form.hidden=false;$('#q-msg').focus()};
 // keep the services in the popup and on the page the same
 $$('#ask [name=service]').forEach(c=>c.onchange=()=>{const b=$(`.svc[data-svc="${c.value}"]`);if(b&&(b.getAttribute('aria-pressed')==='true')!==c.checked)b.click()});
